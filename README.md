@@ -1,5 +1,5 @@
 # Important
-This project is currently unmaintained. But fear not, vins forked the code and improved it quite a bit!
+This project is currently unmaintained. But fear not, vins forked the code and improved it quite a bit!   
 Go here: https://github.com/nbvins/bsdfetch
 
 # bsdfetch
