@@ -1,3 +1,7 @@
+# Important
+This project is currently unmaintained. But fear not, vins forked the code and improved it quite a bit!
+Go here: https://github.com/nbvins/bsdfetch
+
 # bsdfetch
 
 **bsdfetch** is a simple tool to show information about a running **FreeBSD/OpenBSD/MidnightBSD/NetBSD/DragonflyBSD** system.
